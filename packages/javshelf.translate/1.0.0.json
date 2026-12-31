@@ -1,0 +1,9 @@
+{
+  "apiVersion": 2,
+  "id": "javshelf.translate",
+  "version": "1.0.0",
+  "name": "AI 翻译",
+  "page": {
+    "type": "ai.translate"
+  }
+}

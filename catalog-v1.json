@@ -9,6 +9,26 @@
       "path": "packages/javshelf.ffmpeg/1.0.0.json",
       "size": 340,
       "sha256": "f2c40c22c672a5259606dbc765a4fd02408940509b5ce703d2adb6dcfe924d4c"
+    },
+    {
+      "id": "javshelf.translate",
+      "name": "AI 翻译",
+      "description": "翻译影片标题、简介和 SRT 字幕，保留原文与时间轴",
+      "version": "1.0.0",
+      "apiVersion": 2,
+      "path": "packages/javshelf.translate/1.0.0.json",
+      "size": 141,
+      "sha256": "620ef73ffa4f06547768716c87a71b6756f12dd59ba9f2ed78b293ff429e886e"
+    },
+    {
+      "id": "javshelf.subtitle",
+      "name": "AI 字幕",
+      "description": "本地识别视频对白，生成原文字幕，可联动 AI 翻译",
+      "version": "1.0.0",
+      "apiVersion": 2,
+      "path": "packages/javshelf.subtitle/1.0.0.json",
+      "size": 269,
+      "sha256": "7fa126fda362b2dc301d0cdda159bbe0040d6acc730986c082defea2171133cb"
     }
   ]
 }

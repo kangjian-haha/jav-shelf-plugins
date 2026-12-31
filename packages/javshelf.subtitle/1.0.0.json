@@ -1,0 +1,17 @@
+{
+  "apiVersion": 2,
+  "id": "javshelf.subtitle",
+  "version": "1.0.0",
+  "name": "AI 字幕",
+  "contributes": {
+    "movie.file.actions": [
+      {
+        "command": "open",
+        "label": "AI 字幕"
+      }
+    ]
+  },
+  "page": {
+    "type": "ai.subtitle"
+  }
+}
