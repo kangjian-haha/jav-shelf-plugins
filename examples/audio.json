@@ -1,0 +1,16 @@
+{
+  "apiVersion": 1,
+  "id": "example.audio",
+  "version": "1.0.0",
+  "name": "提取音频",
+  "contributes": {
+    "movie.file.actions": [
+      { "command": "open", "label": "提取音频" }
+    ]
+  },
+  "page": {
+    "type": "media.export",
+    "modes": ["audio"],
+    "defaultMode": "audio"
+  }
+}

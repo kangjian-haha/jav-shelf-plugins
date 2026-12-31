@@ -1,0 +1,14 @@
+{
+  "plugins": [
+    {
+      "id": "javshelf.ffmpeg",
+      "name": "FFmpeg 视频工具",
+      "description": "转换 MP4 / MKV、压缩视频，提取音频和内嵌字幕",
+      "version": "1.0.0",
+      "apiVersion": 1,
+      "path": "packages/javshelf.ffmpeg/1.0.0.json",
+      "size": 340,
+      "sha256": "f2c40c22c672a5259606dbc765a4fd02408940509b5ce703d2adb6dcfe924d4c"
+    }
+  ]
+}

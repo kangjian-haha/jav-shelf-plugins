@@ -1,0 +1,16 @@
+{
+  "apiVersion": 1,
+  "id": "javshelf.ffmpeg",
+  "version": "1.0.0",
+  "name": "FFmpeg 视频工具",
+  "contributes": {
+    "movie.file.actions": [
+      { "command": "open", "label": "FFmpeg" }
+    ]
+  },
+  "page": {
+    "type": "media.export",
+    "modes": ["h264", "hevc", "copy", "audio", "subtitle"],
+    "defaultMode": "h264"
+  }
+}
