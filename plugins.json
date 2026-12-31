@@ -1,0 +1,13 @@
+{
+  "plugins": [
+    {
+      "id": "ffmpeg",
+      "name": "FFmpeg 视频工具",
+      "version": "8.1.4-54",
+      "platform": "win32-x64",
+      "url": "https://github.com/FFmpeg-Builds/FFmpeg-Builds/releases/download/autobuild-2026-12-31-12-43/ffmpeg-n8.1.4-54-gc9f829d653-win64-gpl-8.1.zip",
+      "size": 198450121,
+      "sha256": "57b3db55624050c9979c266d78de30f70be28c71df26b1fe5b0155c0d1618b0f"
+    }
+  ]
+}
